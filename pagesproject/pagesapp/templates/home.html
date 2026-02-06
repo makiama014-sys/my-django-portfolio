@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3 border">
+    <div class="container-fluid py-5 text-center">
+        <h1 class="display-5 fw-bold text-dark">Welcome to My Django Portfolio</h1>
+        <p class="fs-4 text-muted">I am a passionate Python Django Developer with 1 year of experience building functional web applications.</p>
+        <hr class="my-4">
+        <p>Check out my latest projects below or contact me for collaboration.</p>
+        <a href="{% url 'about' %}" class="btn btn-warning btn-lg px-4">More About Me</a>
+    </div>
+</div>
+
+<div class="row text-center">
+    <h2 class="mb-4">Featured Projects</h2>
+    
+    <div class="col-md-6 mb-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title text-primary">Django Blog</h5>
+                <p class="card-text">A full-featured blog where you can display and manage posts efficiently.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm">View Project</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title text-success">Smart Calculator</h5>
+                <p class="card-text">Basic arithmetic operations with automatic Even/Odd detection logic.</p>
+                <a href="#" class="btn btn-outline-success btn-sm">Try Calculator</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}
